@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>最新消息</title>
+</head>
+<body>
+    <h1>最新消息</h1>
+    <a href="/">首頁</a> |
+    <a href="/about">關於本站</a>
+</body>
+</html>
